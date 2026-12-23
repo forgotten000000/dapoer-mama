@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dapoer Mama | Cake, Puding &amp; Hampers Pekanbaru</title>
+<link href="https://googleapis.com" rel="stylesheet">
+<link rel="stylesheet" href="https://cloudflare.com">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="petal-layer" id="petalLayer"></div>
+
+<nav class="navbar">
+  <div class="container nav-flex">
+    <a href="#" class="brand">
+      <div class="brand-badge"><i class="fa-solid fa-cake-candles"></i></div>
+      <div>
+        <span class="brand-title">Dapoer Mama</span>
+        <span class="brand-sub">Cake &amp; Dessert • Pekanbaru</span>
+      </div>
+    </a>
+    <button class="btn-wa-nav" onclick="chatWA('Halo Admin Dapoer Mama 👋 Saya mau tanya katalog menu &amp; ketersediaan stok hari ini.')">
+      <i class="fa-brands fa-whatsapp"></i> Chat Admin
+    </button>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="container hero-box">
+    <div class="pill-tag"><i class="fa-solid fa-sparkles"></i> SPESIALIS PUDING, BOLU TAPAK KUDA &amp; HAMPERS</div>
+    <h1>Sajian Manis Lembut untuk <span class="gold-text">Camilan &amp; Hantaran Spesial</span></h1>
+    <p class="hero-desc">Dibuat setiap hari dari bahan pilihan yang lembut dan tidak terlalu manis. Cocok untuk camilan keluarga, buah tangan, hingga paket hantaran acara.</p>
+    <div class="rating-pill">
+      <span class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i> 4.5</span>
+      <span>• Dipercaya 86+ Pelanggan di Google Maps</span>
+    </div>
+    <div class="hero-btns">
+      <a href="#katalog" class="btn-gold"><i class="fa-solid fa-book-open"></i> Lihat Katalog Menu</a>
+      <button class="btn-wa-hero" onclick="chatWA('Halo Admin Dapoer Mama 👋 Saya mau pesan paket hampers / hantaran, boleh minta info detailnya?')">
+        <i class="fa-brands fa-whatsapp"></i> Pesan Hampers via WA
+      </button>
+    </div>
+  </div>
+</header>
+
+<section id="katalog" class="menu-section">
+  <div class="container">
+    <div class="sec-head">
+      <span class="sub-gold">KATALOG FAVORIT</span>
+      <h2>Menu Andalan Dapoer Mama</h2>
+      <p>Pilih kategori di bawah dan klik tombol pesan untuk langsung mengirim format order ke WhatsApp.</p>
+    </div>
+
+    <div class="tabs">
+      <button class="tab active" data-kat="semua">Semua Menu</button>
+      <button class="tab" data-kat="bolu">Bolu Tapak Kuda</button>
+      <button class="tab" data-kat="puding">Puding Premium</button>
+      <button class="tab" data-kat="hampers">Paket Hampers</button>
+    </div>
+
+    <div class="grid-menu">
+      <div class="card-menu" data-kat="bolu">
+        <span class="ribbon">BEST SELLER</span>
+        <div class="icon-circle"><i class="fa-solid fa-bread-slice"></i></div>
+        <h3>Bolu Tapak Kuda Klasik</h3>
+        <p>Tekstur super lembut dan moist dengan isian selai cokelat / kacang premium yang lumer.</p>
+        <div class="price-row"><span>Mulai dari</span><strong>Rp 65.000</strong></div>
+        <button class="btn-order-wa" onclick="pesanMenu('Bolu Tapak Kuda Klasik', 'Rp 65.000')">
+          <i class="fa-brands fa-whatsapp"></i> Pesan via WhatsApp
+        </button>
+      </div>
+
+      <div class="card-menu" data-kat="bolu">
+        <div class="icon-circle"><i class="fa-solid fa-cookie-bite"></i></div>
+        <h3>Bolu Tapak Kuda Matcha / Keju</h3>
+        <p>Perpaduan bolu lembut dengan olesan matcha wangi atau parutan keju melimpah.</p>
+        <div class="price-row"><span>Mulai dari</span><strong>Rp 75.000</strong></div>
+        <button class="btn-order-wa" onclick="pesanMenu('Bolu Tapak Kuda Matcha / Keju', 'Rp 75.000')">
+          <i class="fa-brands fa-whatsapp"></i> Pesan via WhatsApp
+        </button>
+      </div>
+
+      <div class="card-menu" data-kat="puding">
+        <span class="ribbon">FAVORIT</span>
+        <div class="icon-circle"><i class="fa-solid fa-ice-cream"></i></div>
+        <h3>Puding Regal Vla Vanilla</h3>
+        <p>Lapisan puding cokelat lembut, biskuit Marie Regal renyah, dan siraman vla creamy.</p>
+        <div class="price-row"><span>Mulai dari</span><strong>Rp 85.000</strong></div>
+        <button class="btn-order-wa" onclick="pesanMenu('Puding Regal Vla Vanilla', 'Rp 85.000')">
+          <i class="fa-brands fa-whatsapp"></i> Pesan via WhatsApp
+        </button>
+      </div>
+
+      <div class="card-menu" data-kat="puding">
+        <div class="icon-circle"><i class="fa-solid fa-lemon"></i></div>
+        <h3>Puding Buah Segar &amp; Jelly</h3>
+        <p>Tampilan cantik penuh potongan buah segar dengan rasa manis pas dan menyegarkan.</p>
+        <div class="price-row"><span>Mulai dari</span><strong>Rp 95.000</strong></div>
+        <button class="btn-order-wa" onclick="pesanMenu('Puding Buah Segar &amp; Jelly', 'Rp 95.000')">
+          <i class="fa-brands fa-whatsapp"></i> Pesan via WhatsApp
+        </button>
+      </div>
+
+      <div class="card-menu" data-kat="hampers">
+        <span class="ribbon">HANTARAN</span>
+        <div class="icon-circle"><i class="fa-solid fa-gift"></i></div>
+        <h3>Paket Hampers Cantik &amp; Pita</h3>
+        <p>Kombinasi puding / bolu pilihan dalam box eksklusif lengkap dengan kartu ucapan.</p>
+        <div class="price-row"><span>Mulai dari</span><strong>Rp 150.000</strong></div>
+        <button class="btn-order-wa" onclick="pesanMenu('Paket Hampers Cantik &amp; Pita', 'Rp 150.000')">
+          <i class="fa-brands fa-whatsapp"></i> Pesan via WhatsApp
+        </button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="order-form-sec">
+  <div class="container">
+    <div class="form-card">
+      <div class="sec-head">
+        <span class="sub-gold">FORMAT ORDER CEPAT</span>
+        <h2>Kirim Pesanan Langsung ke WA</h2>
+      </div>
+      <div class="form-grid">
+        <input type="text" id="namaPemesan" placeholder="Nama Anda">
+        <select id="pilihPaket">
+          <option value="Bolu Tapak Kuda Klasik">Bolu Tapak Kuda Klasik</option>
+          <option value="Bolu Tapak Kuda Matcha/Keju">Bolu Tapak Kuda Matcha/Keju</option>
+          <option value="Puding Regal Vla Vanilla">Puding Regal Vla Vanilla</option>
+          <option value="Puding Buah Segar">Puding Buah Segar</option>
+          <option value="Paket Hampers &amp; Hantaran">Paket Hampers &amp; Hantaran</option>
+        </select>
+        <input type="text" id="catatanKartu" placeholder="Catatan / Isi Kartu Ucapan (Opsional)">
+        <button type="button" class="btn-wa-submit" onclick="kirimFormWA()">
+          <i class="fa-brands fa-whatsapp"></i> Kirim Format Order ke WhatsApp
+        </button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <h3>Dapoer Mama Cake &amp; Dessert</h3>
+    <p>Buka Setiap Hari • Pukul 08.00 – 20.00 WIB • Pekanbaru</p>
+    <p class="studio">Demo Website Katalog dibuat oleh <strong>Soulmate Web Studio</strong></p>
+  </div>
+</footer>
+
+<button class="float-wa" onclick="chatWA('Halo Admin Dapoer Mama 👋 Saya mau konsultasi &amp; pesan kue/puding.')">
+  <i class="fa-brands fa-whatsapp"></i>
+  <span>Order via WA</span>
+</button>
+
+<script src="script.js"></script>
+</body>
+</html>
